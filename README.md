@@ -36,6 +36,19 @@ Developed with precision by **[Bhagyesh Purohit](https://github.com/PurohitBhagy
 
 </div>
 
+## Contents
+
+- [Overview](#overview)
+- [Presentation Modes: Menu Bar / Taskbar vs. Standalone App Window](#presentation-modes-menu-bar--taskbar-vs-standalone-app-window)
+- [Onboarding & Permissions Flow](#onboarding--permissions-flow)
+- [Animated Vigilant Eye](#animated-vigilant-eye)
+- [Downloads](#downloads)
+- [CLI Usage](#cli-usage)
+- [Architecture](#architecture)
+- [Contact & Support](#contact--support)
+- [Hardware Safety Advisory](#hardware-safety-advisory)
+- [License](#license)
+
 ## Overview
 
 By default, closing your laptop lid puts macOS or Windows to sleep immediately unless plugged into AC power with an external monitor attached.
