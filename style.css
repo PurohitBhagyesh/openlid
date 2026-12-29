@@ -238,26 +238,6 @@ body {
   text-align: center;
 }
 
-.hero-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 12px;
-  color: var(--text-muted);
-  border: 1px solid var(--border);
-  background: var(--surface);
-  padding: 4px 10px;
-  border-radius: 999px;
-  margin-bottom: 24px;
-}
-
-.dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent);
-}
-
 .hero-h1 {
   font-size: 40px;
   font-weight: 700;
