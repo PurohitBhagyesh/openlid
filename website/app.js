@@ -34,18 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 2. Top Scroll Progress Bar
-  const progressBar = document.getElementById('scrollLine') || document.getElementById('scrollProgressBar');
-  window.addEventListener('scroll', () => {
-    const scrollTop = window.scrollY || document.documentElement.scrollTop;
-    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    if (docHeight > 0 && progressBar) {
-      const percent = Math.min(100, Math.max(0, (scrollTop / docHeight) * 100));
-      progressBar.style.width = percent + '%';
-    }
-  }, { passive: true });
-
-  // 3. Cross-Platform OS Switcher (macOS vs Windows)
+  // 2. Cross-Platform OS Switcher (macOS vs Windows)
   const btnTabMac = document.getElementById('btnTabMac');
   const btnTabWin = document.getElementById('btnTabWin');
   const panelMac = document.getElementById('panelMac');
@@ -81,7 +70,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  // 4. Live Connection & Demonstration of OpenLid Engine
+  // 3. Live Connection & Demonstration of OpenLid Engine
   const statusHeading = document.getElementById('statusHeading');
   const statusSub = document.getElementById('statusSub');
   const toggleEngineBtn = document.getElementById('toggleEngineBtn');
@@ -156,7 +145,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 5. Buy me a Coffee / Support Widget Logic (Bottom-Left Corner)
+  // 4. Buy me a Coffee / Support Widget Logic (Bottom-Left Corner)
   const snackWidget = document.getElementById('snackWidget');
   const snackPillBtn = document.getElementById('snackPillBtn');
   const snackCard = document.getElementById('snackCard');
@@ -402,7 +391,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 6. Mobile Navigation Drawer Toggle
+  // 5. Mobile Navigation Drawer Toggle
   const navToggleBtn = document.getElementById('navToggleBtn');
   const mobileDrawer = document.getElementById('mobileDrawer');
 
@@ -428,7 +417,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 7. Mobile Device Compatibility Detection & Native Share
+  // 6. Mobile Device Compatibility Detection & Native Share
   const mobileCompatCard = document.getElementById('mobileCompatCard');
   const btnShareMobileLink = document.getElementById('btnShareMobileLink');
   const shareMobileText = document.getElementById('shareMobileText');
@@ -471,7 +460,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 8. Report a Problem Modal Logic
+  // 7. Report a Problem Modal Logic
   const reportModal = document.getElementById('reportModal');
   const btnCloseReportModal = document.getElementById('btnCloseReportModal');
   const btnFooterReport = document.getElementById('btnFooterReport');
@@ -514,7 +503,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 9. Floating Share Widget Logic (Bottom-Right Corner)
+  // 8. Floating Share Widget Logic (Bottom-Right Corner)
   const shareWidget = document.getElementById('shareWidget');
   const sharePillBtn = document.getElementById('sharePillBtn');
   const shareCard = document.getElementById('shareCard');
