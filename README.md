@@ -265,9 +265,15 @@ openlid/
 │   ├── OpenLid.ps1                  # Zero-install PowerShell engine & launcher
 │   ├── openlid.cmd                  # Windows batch launcher
 │   └── README-Windows.txt           # Windows instructions
-├── index.html                       # Product landing site with Eye theme switcher
-├── style.css                        # Universal responsive design system
-├── app.js                           # State manager, UPI detection & share widget
+├── index.html                       # Responsive product landing page
+├── style.css                        # Desktop and mobile website styles
+├── app.js                           # Theme, navigation, and website widgets
+├── website/                         # Mirrored static-site bundle and deployment assets
+│   ├── index.html
+│   ├── style.css
+│   ├── app.js
+│   ├── assets/
+│   └── downloads/
 ├── downloads/                       # Direct distribution builds (.zip only)
 └── scripts/
     ├── bundle.sh                    # Universal lipo compilation & ZIP packaging
